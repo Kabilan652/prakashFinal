@@ -1,0 +1,12 @@
+[2026-01-13 13:44:34 +0000] [19564] [INFO] Starting gunicorn 23.0.0
+[2026-01-13 13:44:34 +0000] [19564] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2026-01-13 13:44:34 +0000] [19564] [ERROR] connection to ('0.0.0.0', 8000) failed: [Errno 98] Address already in use
+[2026-01-13 13:44:35 +0000] [19564] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2026-01-13 13:44:35 +0000] [19564] [ERROR] connection to ('0.0.0.0', 8000) failed: [Errno 98] Address already in use
+[2026-01-13 13:44:36 +0000] [19564] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2026-01-13 13:44:36 +0000] [19564] [ERROR] connection to ('0.0.0.0', 8000) failed: [Errno 98] Address already in use
+[2026-01-13 13:44:37 +0000] [19564] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2026-01-13 13:44:37 +0000] [19564] [ERROR] connection to ('0.0.0.0', 8000) failed: [Errno 98] Address already in use
+[2026-01-13 13:44:38 +0000] [19564] [ERROR] Connection in use: ('0.0.0.0', 8000)
+[2026-01-13 13:44:38 +0000] [19564] [ERROR] connection to ('0.0.0.0', 8000) failed: [Errno 98] Address already in use
+[2026-01-13 13:44:39 +0000] [19564] [ERROR] Can't connect to ('0.0.0.0', 8000)
