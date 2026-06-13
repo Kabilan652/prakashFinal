@@ -1,7 +1,14 @@
-backend/venv/
-backend/**/venv/
+# Python virtual environments
+venv/
+**/venv/
 myenv/
+
+# Node
 node_modules/
+
+# Environment files
 .env
+
+# Python cache
 __pycache__/
 *.pyc
